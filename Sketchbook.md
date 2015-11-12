@@ -1,0 +1,1 @@
+Sketchbook, é o programa feito em C, gravado no Arduino para enviar sinais de liga/desliga para o solenóide. E receber os dados colhidos pelo sensor de umidade.
