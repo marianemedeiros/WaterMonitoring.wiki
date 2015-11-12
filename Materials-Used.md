@@ -5,3 +5,4 @@ Os materais utilizados neste projeto foram:
 * Sensor de Humidade da terra;
 ![](http://t3.gstatic.com/images?q=tbn:ANd9GcSpmHP3MZzWFEu7sWtge8O8tmvrqS8nNgPmOzPRgivBNy15-VoXxw)
 * Solenóide.
+
