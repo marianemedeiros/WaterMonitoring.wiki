@@ -1,10 +1,10 @@
 Os materais utilizados neste projeto foram:
 
-![](http://mlb-s2-p.mlstatic.com/452601-MLB20349420085_072015-C.jpg)
 * Arduino;
+![](http://mlb-s2-p.mlstatic.com/452601-MLB20349420085_072015-C.jpg)
 
-![](http://t3.gstatic.com/images?q=tbn:ANd9GcSpmHP3MZzWFEu7sWtge8O8tmvrqS8nNgPmOzPRgivBNy15-VoXxw)
 * Sensor de Umidade da terra;
+![](http://t3.gstatic.com/images?q=tbn:ANd9GcSpmHP3MZzWFEu7sWtge8O8tmvrqS8nNgPmOzPRgivBNy15-VoXxw)
 
-![](http://mlb-s2-p.mlstatic.com/valvula-solenoide-simples-entrada-de-agua-110220v-csuporte-802601-MLB20358151118_072015-O.jpg)
 * Solenóide.
+![](http://mlb-s2-p.mlstatic.com/valvula-solenoide-simples-entrada-de-agua-110220v-csuporte-802601-MLB20358151118_072015-O.jpg)
