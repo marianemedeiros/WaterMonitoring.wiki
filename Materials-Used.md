@@ -11,6 +11,10 @@ Os materiais utilizados neste projeto foram:
 ![](http://mlb-s2-p.mlstatic.com/valvula-solenoide-simples-entrada-de-agua-110220v-csuporte-802601-MLB20358151118_072015-O.jpg)
 
 
+* Rele.
+![]()
+
+
 
 Materials used in this project:
 
